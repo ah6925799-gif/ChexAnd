@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ChexAnd — Магазин чехлов для телефонов</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+
+<body>
+
+<header>
+
+<div class="top">
+
+<div class="logo">
+<i class="fa-solid fa-mobile-screen-button"></i>
+ChexAnd
+</div>
+
+<nav>
+
+<a href="#">Главная</a>
+<a href="#">Каталог</a>
+<a href="#">Новинки</a>
+<a href="#">Скидки</a>
+<a href="#">Контакты</a>
+
+</nav>
+
+<div class="icons">
+
+<div class="search">
+
+<input
+type="text"
+placeholder="Поиск чехлов..."
+id="searchInput"
+onkeyup="searchProducts()">
+
+<i class="fa-solid fa-magnifying-glass"></i>
+
+</div>
+
+<button class="favoriteBtn">
+
+<i class="fa-regular fa-heart"></i>
+
+</button>
+
+<button class="cartBtn" onclick="openCart()">
+
+<i class="fa-solid fa-cart-shopping"></i>
+
+<span id="cartCount">0</span>
+
+</button>
+
+</div>
+
+</div>
+
+</header>
+
+<section class="hero">
+
+<div class="hero-text">
+
+<h1>
+
+Лучшие чехлы
+для вашего смартфона
+
+</h1>
+
+<p>
+
+Стиль.
+Защита.
+Качество.
+
+Более 500 моделей.
+
+</p>
+
+<button>
+
+Смотреть каталог
+
+</button>
+
+</div>
+
+<div class="hero-image">
+
+<img src="Images/banner.png/photo_2026-07-25_19-05-16.jpg" alt="Banner">
+
+</div>
+
+</section>
+
+<section class="categories">
+
+<h2>
+
+Популярные категории
+
+</h2>
+
+<div class="category-grid">
+
+<div class="category">
+
+<img src="Images/iphone.png/Снимок экрана 2026-07-25 173855.png">
+
+<h3>iPhone</h3>
+
+</div>
+
+<div class="category">
+
+<img src="Images/samsung.png/Снимок экрана 2026-07-25 173935.png">
+
+<h3>Samsung</h3>
+
+</div>
+
+<div class="category">
+
+<img src="Images/xiaomi.png/Снимок экрана 2026-07-25 174017.png">
+
+<h3>Xiaomi</h3>
+
+</div>
+
+<div class="category">
+
+<img src="Images/pixel.png/Снимок экрана 2026-07-25 174138.png">
+
+<h3>Google Pixel</h3>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="products">
+
+<h2>
+
+Популярные товары
+
+</h2>
+
+<div class="product-grid">
+<div class="product-card">
+
+    <span class="badge">Хит</span>
+
+    <img src="Images/iphone15.jpg/Снимок экрана 2026-07-25 174308.png" alt="Чехол iPhone 15 Pro">
+
+    <h3>Чехол iPhone 15 Pro</h3>
+
+    <p class="price">$29</p>
+
+    <button onclick="buy('Чехол iPhone 15 Pro',29)">
+        Купить
+    </button>
+
+</div>
+
+<div class="product-card">
+
+    <span class="badge">Новинка</span>
+
+    <img src="Images/s24.jpg/Снимок экрана 2026-07-25 174355.png" alt="Чехол Samsung S24 Ultra">
+
+    <h3>Чехол Samsung S24 Ultra</h3>
+
+    <p class="price">$25</p>
+
+    <button onclick="buy('Чехол Samsung S24 Ultra',25)">
+        Купить
+    </button>
+
+</div>
+
+<div class="product-card">
+
+    <span class="badge">-15%</span>
+
+    <img src="Images/clear.jpg/Снимок экрана 2026-07-25 174435.png" alt="Прозрачный чехол">
+
+    <h3>Прозрачный чехол</h3>
+
+    <p class="price">$15</p>
+
+    <button onclick="buy('Прозрачный чехол',15)">
+        Купить
+    </button>
+
+</div>
+
+<div class="product-card">
+
+    <span class="badge">Премиум</span>
+
+    <img src="Images/leather.jpg/Снимок экрана 2026-07-25 174526.png" alt="Кожаный чехол">
+
+    <h3>Кожаный чехол</h3>
+
+    <p class="price">$39</p>
+
+    <button onclick="buy('Кожаный чехол',39)">
+        Купить
+    </button>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="advantages">
+
+<h2>Почему выбирают ChexAnd?</h2>
+
+<div class="advantages-grid">
+
+<div class="advantage">
+<h3>🚚 Быстрая доставка</h3>
+<p>Отправка заказа в течение 24 часов.</p>
+</div>
+
+<div class="advantage">
+<h3>🛡️ Гарантия качества</h3>
+<p>Только качественные материалы и проверенные модели.</p>
+</div>
+
+<div class="advantage">
+<h3>💳 Безопасная оплата</h3>
+<p>Удобные способы оплаты и защита покупателя.</p>
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<div class="footer-content">
+
+<h3>ChexAnd</h3>
+
+<p>Стильные чехлы для современных смартфонов.</p>
+
+<p>📧 support@chexand.com</p>
+
+<p>📱 +374 99 33 35 36</p>
+
+<p>© 2026 ChexAnd. Все права защищены.</p>
+
+</div>
+
+</footer>
+
+<!-- Боковая корзина -->
+<div class="cart-sidebar" id="cartSidebar">
+
+    <div class="cart-header">
+
+        <h2>🛒 Корзина</h2>
+
+        <button class="close-cart" onclick="closeCart()">
+            ✖
+        </button>
+
+    </div>
+
+    <div id="cartItems">
+
+        <p class="empty-cart">
+            Корзина пока пуста
+        </p>
+
+    </div>
+
+    <div class="cart-footer">
+
+        <h3>
+            Итого:
+            <span id="cartTotal">$0</span>
+        </h3>
+
+        <button class="checkout-btn">
+            Оформить заказ
+        </button>
+
+        <button class="clear-btn" onclick="clearCart()">
+            Очистить корзину
+        </button>
+
+    </div>
+
+</div>
+
+<!-- Затемнение -->
+<div class="overlay" id="overlay" onclick="closeCart()"></div>
+
+<script src="script.js"></script>
+
+<script src="script.js"></script>
+
+
+
+</body>
+</html>
